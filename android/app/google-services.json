@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "440377659275",
+    "project_id": "homenursing-3dc20",
+    "storage_bucket": "homenursing-3dc20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440377659275:android:6386a58ad0cf457c6fe98e",
+        "android_client_info": {
+          "package_name": "com.example.home_nursing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaPkAaQxrOFV3TK1SNsGuDfs9Okk5UkK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

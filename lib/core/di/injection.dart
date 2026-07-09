@@ -1,33 +1,11 @@
-import 'package:get_it/get_it.dart';
-
-final GetIt sl = GetIt.instance;
+import 'package:home_nursing/features/auth/auth_injection.dart';
 
 Future<void> initDependencies() async {
-  /// -------------------------
-  /// Core Services
-  /// -------------------------
+  /// Core
 
-  // Example: sl.registerLazySingleton(() => ApiClient());
+  /// External
 
-  /// -------------------------
-  /// External (Firebase, etc.)
-  /// -------------------------
+  /// Features
 
-  // Example: sl.registerLazySingleton(() => FirebaseAuth.instance);
-
-  /// -------------------------
-  /// Repositories
-  /// -------------------------
-
-  // Example:
-  // sl.registerLazySingleton<AuthRepository>(
-  //   () => AuthRepositoryImpl(sl()),
-  // );
-
-  /// -------------------------
-  /// BLoCs / Cubits
-  /// -------------------------
-
-  // Example:
-  // sl.registerFactory(() => AuthCubit(sl()));
+  await initAuth();
 }
